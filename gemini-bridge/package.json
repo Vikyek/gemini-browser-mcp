@@ -1,0 +1,30 @@
+{
+  "name": "gemini-browser-mcp",
+  "author": "Walkoud",
+  "version": "1.1.2",
+  "type": "module",
+  "description": "MCP server that bridges Claude Code to Google Gemini via a Chrome extension",
+  "main": "server.js",
+  "bin": {
+    "gemini-browser-mcp": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "server.js",
+    "package.json",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "gemini",
+    "claude",
+    "chrome-extension",
+    "model-context-protocol",
+    "claude-code"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "ws": "^8.16.0"
+  }
+}

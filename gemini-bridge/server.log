@@ -1,0 +1,244 @@
+[2026-07-06T11:26:34.620Z] Server process starting...
+[2026-07-06T11:26:34.658Z] MCP server ready on stdio
+[2026-07-06T11:26:34.799Z] New WebSocket client connected
+[2026-07-06T11:26:34.799Z] Set as chromeClient (extension)
+[2026-07-06T11:26:40.193Z] New WebSocket client connected
+[2026-07-06T11:26:40.196Z] Forwarding ask to extension (req: direct_1783337200189)
+[2026-07-06T11:26:49.928Z] Direct response (1305 chars) for req direct_1783337200189
+[2026-07-06T11:26:49.935Z] WebSocket client disconnected
+[2026-07-06T11:27:39.367Z] Server process starting...
+[2026-07-06T11:27:39.407Z] MCP server ready on stdio
+[2026-07-06T11:27:39.633Z] Server process starting...
+[2026-07-06T11:27:39.655Z] ListToolsRequest called by MCP client
+[2026-07-06T11:27:39.672Z] MCP server ready on stdio
+[2026-07-06T11:27:39.674Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\Desktop\gemini-pro-help-me\gemini-bridge\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/Desktop/gemini-pro-help-me/gemini-bridge/server.js:50:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-07-06T11:27:39.697Z] ListToolsRequest called by MCP client
+[2026-07-06T11:27:40.328Z] New WebSocket client connected
+[2026-07-06T11:27:40.329Z] Set as chromeClient (extension)
+[2026-07-06T11:27:54.063Z] CallToolRequest: ask_gemini_web
+[2026-07-06T11:27:54.063Z] Sending prompt (60 chars) to extension (req: req_1783337274063_1)...
+[2026-07-06T11:28:03.822Z] MCP response (1087 chars) for req req_1783337274063_1
+[2026-07-06T11:28:16.036Z] CallToolRequest: ask_gemini_web
+[2026-07-06T11:28:16.036Z] Sending prompt (54 chars) to extension (req: req_1783337296036_2)...
+[2026-07-06T11:28:27.288Z] MCP response (1603 chars) for req req_1783337296036_2
+[2026-07-06T11:34:51.085Z] Server process starting...
+[2026-07-06T11:34:51.130Z] MCP server ready on stdio
+[2026-07-06T11:34:51.363Z] Server process starting...
+[2026-07-06T11:34:51.381Z] ListToolsRequest called by MCP client
+[2026-07-06T11:34:51.400Z] MCP server ready on stdio
+[2026-07-06T11:34:51.401Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\Desktop\gemini-pro-help-me\gemini-bridge\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/Desktop/gemini-pro-help-me/gemini-bridge/server.js:50:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-07-06T11:34:51.512Z] ListToolsRequest called by MCP client
+[2026-07-06T11:42:09.344Z] New WebSocket client connected
+[2026-07-06T11:42:09.345Z] Set as chromeClient (extension)
+[2026-07-06T11:42:09.346Z] No matching pending request (reqId: undefined)
+[2026-07-06T11:42:57.497Z] WebSocket client disconnected
+[2026-07-06T11:42:57.497Z] chromeClient set to null
+[2026-07-06T11:42:59.471Z] New WebSocket client connected
+[2026-07-06T11:42:59.471Z] Set as chromeClient (extension)
+[2026-07-06T11:42:59.471Z] No matching pending request (reqId: undefined)
+[2026-07-06T12:02:20.637Z] Server process starting...
+[2026-07-06T12:02:20.667Z] MCP server ready on stdio
+[2026-07-06T12:02:20.668Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\Desktop\gemini-pro-help-me\gemini-bridge\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/Desktop/gemini-pro-help-me/gemini-bridge/server.js:51:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-07-06T12:02:20.855Z] ListToolsRequest called by MCP client
+[2026-07-06T12:02:20.909Z] Server process starting...
+[2026-07-06T12:02:20.947Z] MCP server ready on stdio
+[2026-07-06T12:02:20.948Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\Desktop\gemini-pro-help-me\gemini-bridge\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/Desktop/gemini-pro-help-me/gemini-bridge/server.js:51:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-07-06T12:02:21.015Z] ListToolsRequest called by MCP client
+[2026-07-06T12:03:10.767Z] Server process starting...
+[2026-07-06T12:03:10.808Z] MCP server ready on stdio
+[2026-07-06T12:03:10.809Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\Desktop\gemini-pro-help-me\gemini-bridge\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/Desktop/gemini-pro-help-me/gemini-bridge/server.js:51:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-07-06T12:03:11.007Z] ListToolsRequest called by MCP client
+[2026-07-06T12:03:11.117Z] Server process starting...
+[2026-07-06T12:03:11.163Z] MCP server ready on stdio
+[2026-07-06T12:03:11.164Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\Desktop\gemini-pro-help-me\gemini-bridge\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/Desktop/gemini-pro-help-me/gemini-bridge/server.js:51:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-07-06T12:03:11.233Z] ListToolsRequest called by MCP client
+[2026-07-06T12:03:56.764Z] CallToolRequest: ask_gemini_web
+[2026-07-06T12:03:56.764Z] Warning: Chrome extension not connected, waiting up to 20s...
+[2026-07-06T12:04:16.942Z] Error: Chrome extension not connected (no client)
+[2026-07-06T12:04:20.011Z] CallToolRequest: ask_gemini_web
+[2026-07-06T12:04:20.012Z] Warning: Chrome extension not connected, waiting up to 20s...
+[2026-07-06T12:04:41.398Z] WebSocket client disconnected
+[2026-07-06T12:04:41.398Z] chromeClient set to null
+[2026-07-06T12:04:42.643Z] New WebSocket client connected
+[2026-07-06T12:04:42.644Z] Set as chromeClient (extension)
+[2026-07-06T12:04:42.644Z] No matching pending request (reqId: undefined)
+[2026-07-06T12:05:01.800Z] CallToolRequest: ask_gemini_web
+[2026-07-06T12:05:01.800Z] Sending prompt (3 chars) to extension (req: req_1783339501800_1)...
+[2026-07-06T12:05:09.262Z] MCP response (1 chars) for req req_1783339501800_1
+[2026-07-06T12:14:18.619Z] WebSocket client disconnected
+[2026-07-06T12:14:18.619Z] chromeClient set to null
+[2026-07-06T12:14:20.097Z] New WebSocket client connected
+[2026-07-06T12:14:20.097Z] Set as chromeClient (extension)
+[2026-07-06T12:14:20.098Z] No matching pending request (reqId: undefined)
+[2026-07-06T12:18:30.677Z] WebSocket client disconnected
+[2026-07-06T12:18:30.678Z] chromeClient set to null
+[2026-07-06T12:18:32.676Z] New WebSocket client connected
+[2026-07-06T12:18:32.677Z] Set as chromeClient (extension)
+[2026-07-06T12:18:32.677Z] No matching pending request (reqId: undefined)
+[2026-07-06T12:18:38.801Z] WebSocket client disconnected
+[2026-07-06T12:18:38.801Z] chromeClient set to null
+[2026-07-06T12:18:40.277Z] New WebSocket client connected
+[2026-07-06T12:18:40.277Z] Set as chromeClient (extension)
+[2026-07-06T12:18:40.278Z] No matching pending request (reqId: undefined)
+[2026-07-06T12:19:05.897Z] CallToolRequest: ask_gemini_web
+[2026-07-06T12:19:05.898Z] Sending prompt (3 chars) to extension (req: req_1783340345898_2)...
+[2026-07-06T12:19:15.399Z] MCP response (9 chars) for req req_1783340345898_2
+[2026-07-06T12:25:10.712Z] Server process starting...
+[2026-07-06T12:25:10.746Z] MCP server ready on stdio
+[2026-07-06T12:25:10.747Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\Desktop\gemini-pro-help-me\gemini-bridge\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/Desktop/gemini-pro-help-me/gemini-bridge/server.js:51:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-07-06T12:25:10.950Z] Server process starting...
+[2026-07-06T12:25:10.986Z] ListToolsRequest called by MCP client
+[2026-07-06T12:25:10.989Z] MCP server ready on stdio
+[2026-07-06T12:25:10.990Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\Desktop\gemini-pro-help-me\gemini-bridge\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/Desktop/gemini-pro-help-me/gemini-bridge/server.js:51:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-07-06T12:25:11.044Z] ListToolsRequest called by MCP client
+[2026-07-06T12:25:13.284Z] Server process starting...
+[2026-07-06T12:25:13.309Z] MCP server ready on stdio
+[2026-07-06T12:25:13.310Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\AppData\Local\npm-cache\_npx\84dbfa733b00b4d3\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/AppData/Local/npm-cache/_npx/84dbfa733b00b4d3/node_modules/gemini-browser-mcp/server.js:51:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+[2026-07-06T12:25:13.320Z] ListToolsRequest called by MCP client
+[2026-07-06T12:25:23.848Z] CallToolRequest: ask_gemini_web
+[2026-07-06T12:25:23.848Z] Warning: Chrome extension not connected, waiting up to 20s...
+[2026-07-06T12:25:44.017Z] Error: Chrome extension not connected (no client)
+[2026-07-06T12:26:10.540Z] CallToolRequest: ask_gemini_web
+[2026-07-06T12:26:10.541Z] Warning: Chrome extension not connected, waiting up to 20s...
+[2026-07-06T12:26:30.735Z] Error: Chrome extension not connected (no client)
+[2026-07-06T12:26:30.741Z] CallToolRequest: ask_gemini_web
+[2026-07-06T12:26:30.741Z] Warning: Chrome extension not connected, waiting up to 20s...
+[2026-07-06T12:26:50.906Z] Error: Chrome extension not connected (no client)
+[2026-07-06T12:27:37.860Z] Server process starting...
+[2026-07-06T12:27:37.896Z] MCP server ready on stdio
+[2026-07-06T12:27:38.139Z] Server process starting...
+[2026-07-06T12:27:38.161Z] ListToolsRequest called by MCP client
+[2026-07-06T12:27:38.174Z] MCP server ready on stdio
+[2026-07-06T12:27:38.175Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\Desktop\gemini-pro-help-me\gemini-bridge\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/Desktop/gemini-pro-help-me/gemini-bridge/server.js:51:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-07-06T12:27:38.224Z] ListToolsRequest called by MCP client
+[2026-07-06T12:27:39.164Z] New WebSocket client connected
+[2026-07-06T12:27:39.165Z] Set as chromeClient (extension)
+[2026-07-06T12:27:39.166Z] No matching pending request (reqId: undefined)
+[2026-07-06T12:27:40.458Z] Server process starting...
+[2026-07-06T12:27:40.484Z] MCP server ready on stdio
+[2026-07-06T12:27:40.485Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\AppData\Local\npm-cache\_npx\84dbfa733b00b4d3\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/AppData/Local/npm-cache/_npx/84dbfa733b00b4d3/node_modules/gemini-browser-mcp/server.js:51:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+[2026-07-06T12:27:40.495Z] ListToolsRequest called by MCP client
+[2026-07-06T12:27:42.677Z] CallToolRequest: ask_gemini_web
+[2026-07-06T12:27:42.677Z] Sending prompt (13 chars) to extension (req: req_1783340862677_1)...
+[2026-07-06T12:27:57.117Z] MCP response (442 chars) for req req_1783340862677_1
+[2026-07-06T12:30:16.674Z] Server process starting...
+[2026-07-06T12:30:16.693Z] Server process starting...
+[2026-07-06T12:30:16.711Z] MCP server ready on stdio
+[2026-07-06T12:30:16.712Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\Desktop\gemini-pro-help-me\gemini-bridge\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/Desktop/gemini-pro-help-me/gemini-bridge/server.js:51:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-07-06T12:30:16.725Z] MCP server ready on stdio
+[2026-07-06T12:30:16.726Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\Desktop\gemini-pro-help-me\gemini-bridge\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/Desktop/gemini-pro-help-me/gemini-bridge/server.js:51:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-07-06T12:30:16.728Z] ListToolsRequest called by MCP client
+[2026-07-06T12:30:16.759Z] ListToolsRequest called by MCP client
+[2026-07-06T12:30:19.443Z] Server process starting...
+[2026-07-06T12:30:19.468Z] MCP server ready on stdio
+[2026-07-06T12:30:19.469Z] WebSocket server error: Error: listen EADDRINUSE: address already in use :::8085
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at new WebSocketServer (C:\Users\volka\AppData\Local\npm-cache\_npx\84dbfa733b00b4d3\node_modules\ws\lib\websocket-server.js:112:20)
+    at file:///C:/Users/volka/AppData/Local/npm-cache/_npx/84dbfa733b00b4d3/node_modules/gemini-browser-mcp/server.js:51:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+[2026-07-06T12:30:19.481Z] ListToolsRequest called by MCP client

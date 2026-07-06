@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Claude-to-Gemini Bridge",
+  "version": "1.1",
+  "description": "Relay prompts from Claude Code MCP server to Gemini Pro web and return responses.",
+  "permissions": ["tabs", "scripting", "storage"],
+  "host_permissions": ["https://gemini.google.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Gemini Bridge"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://gemini.google.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

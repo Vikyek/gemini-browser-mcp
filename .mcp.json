@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "gemini-bridge": {
+      "command": "node",
+      "args": [
+        "C:/Users/volka/Desktop/gemini-pro-help-me/gemini-bridge/server.js"
+      ]
+    }
+  }
+}
