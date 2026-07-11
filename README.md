@@ -21,14 +21,20 @@ Instead of using the Gemini API, it interacts with the Gemini web app directly, 
 
 ## Quick Start
 
-### 1. Load the Chrome Extension
+### 1. Install the Chrome Extension
 
-1. Load the `chrome-extension/` folder as an unpacked extension in Chrome:
-   - Go to `chrome://extensions/`
-   - Enable **Developer mode** (top-right toggle)
-   - Click **Load unpacked** (top-left button)
-   - Select the `chrome-extension/` folder from this repository
-2. Open a tab on [gemini.google.com](https://gemini.google.com) and confirm you are logged in.
+**Option A — Download a release:**  
+Grab the extension from the [GitHub releases page](https://github.com/Walkoud/gemini-browser-mcp/releases), unzip it, and load the folder in Chrome.
+
+**Option B — Use the repo directly:**  
+Clone the repository and load `chrome-extension/` as an unpacked extension:
+
+1. Go to `chrome://extensions/`
+2. Enable **Developer mode** (top-right toggle)
+3. Click **Load unpacked** (top-left button)
+4. Select the `chrome-extension/` folder from this repository
+
+Then open a tab on [gemini.google.com](https://gemini.google.com) and confirm you are logged in.
 
 ### 2. Configure Claude Code
 

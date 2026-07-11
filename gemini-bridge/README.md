@@ -14,12 +14,18 @@ This runs the setup wizard, which configures Claude Code for you automatically.
 
 ## Manual Setup
 
-### 1. Chrome Extension
+### 1. Install the Chrome Extension
 
-Load the `chrome-extension/` folder as an unpacked extension in Chrome:
+Download the extension from the [GitHub releases page](https://github.com/Walkoud/gemini-browser-mcp/releases) or clone the repo and load it as an unpacked extension:
+
+```bash
+git clone https://github.com/Walkoud/gemini-browser-mcp.git
+```
+
+Then load the `chrome-extension/` folder in Chrome:
 1. Go to `chrome://extensions/`
-2. Enable "Developer mode"
-3. Click "Load unpacked" and select the `chrome-extension/` folder
+2. Enable **Developer mode** (top-right toggle)
+3. Click **Load unpacked** and select the `chrome-extension/` folder
 
 Make sure you're logged in at [gemini.google.com](https://gemini.google.com).
 
