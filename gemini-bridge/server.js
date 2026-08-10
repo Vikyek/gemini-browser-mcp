@@ -8,47 +8,77 @@ import {
 import { WebSocketServer } from "ws";
 import fs from "fs";
 import path from "path";
-import { execSync } from "child_process";
+import { fileURLToPath } from "url";
 
-// Simple file logger
-const logPath = "C:\\Users\\volka\\Desktop\\gemini-pro-help-me\\gemini-bridge\\server.log";
+// File logger, kept in the module dir and rotated to avoid unbounded growth
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const logPath = path.join(__dirname, "server.log");
+const MAX_LOG_BYTES = 5 * 1024 * 1024; // 5 MB
 function logToFile(msg) {
   try {
+    try {
+      if (fs.existsSync(logPath) && fs.statSync(logPath).size > MAX_LOG_BYTES) {
+        fs.writeFileSync(logPath, `[${new Date().toISOString()}] [log rotated] previous log truncated\n`);
+      }
+    } catch {}
     fs.appendFileSync(logPath, `[${new Date().toISOString()}] ${msg}\n`);
   } catch (e) {}
 }
 
 logToFile("Server process starting...");
 
-// Kill any previous instances of this server (same script path) before starting
-try {
-  const scriptPath = "gemini-pro-help-me\\\\gemini-bridge\\\\server.js";
-  const result = execSync(
-    `wmic process where "name='node.exe' and CommandLine like '%${scriptPath}%'" get ProcessId /format:value`,
-    { encoding: "utf8", stdio: ["pipe", "pipe", "pipe"] }
-  );
-  const pids = result.match(/ProcessId=(\d+)/g)?.map((m) => parseInt(m.split("=")[1])) ?? [];
-  for (const pid of pids) {
-    if (pid !== process.pid) {
-      try {
-        process.kill(pid);
-        logToFile(`Killed previous instance PID ${pid}`);
-      } catch {}
-    }
-  }
-} catch {}
-
-// Keep process alive on errors
+// Keep process alive on errors, but never let error reporting itself recurse.
+// When the MCP client disconnects, stdio breaks and console.error throws EPIPE;
+// an unguarded handler would re-trigger uncaughtException forever (this filled
+// server.log with ~118GB once). On EPIPE the parent is gone, so we shut down.
+let crashing = false;
 process.on("uncaughtException", (err) => {
+  if (crashing) return;
+  crashing = true;
   logToFile(`Uncaught exception: ${err?.stack || err}`);
-  console.error("[Bridge] Uncaught exception:", err);
+  try {
+    console.error("[Bridge] Uncaught exception:", err);
+  } catch {}
+  if (err?.code === "EPIPE" || /EPIPE/i.test(err?.message || "")) {
+    process.exit(0);
+  }
 });
 process.on("unhandledRejection", (err) => {
   logToFile(`Unhandled rejection: ${err?.stack || err}`);
-  console.error("[Bridge] Unhandled rejection:", err);
 });
 
-const wss = new WebSocketServer({ port: 8085 });
+// When the MCP client (parent Claude Code session) closes its stdin, the session
+// is over. Exit promptly so we don't linger as an orphan holding port 8085 and
+// blocking future sessions from reaching the extension.
+const exitOnStdinClose = () => {
+  logToFile("stdin closed — parent MCP client disconnected, exiting");
+  process.exit(0);
+};
+process.stdin.on("end", exitOnStdinClose);
+process.stdin.on("close", exitOnStdinClose);
+
+let wss = null;
+let bindAttempts = 0;
+function startWebSocketServer() {
+  bindAttempts++;
+  wss = new WebSocketServer({ port: 8085 });
+  wss.on("error", (err) => {
+    if (err?.code === "EADDRINUSE") {
+      if (bindAttempts < 30) {
+        logToFile(`Port 8085 busy (attempt ${bindAttempts}/30) — another bridge instance owns it, retrying in 2s...`);
+        setTimeout(startWebSocketServer, 2000);
+      } else {
+        logToFile("Port 8085 still busy after 30 retries — keeping MCP server alive, but the extension cannot be reached.");
+        console.error("[Bridge] WARNING: port 8085 is busy, another bridge instance is running.");
+      }
+    } else {
+      logToFile(`WebSocket server error: ${err?.stack || err}`);
+      console.error("[Bridge] WebSocket server error:", err);
+    }
+  });
+  wss.on("connection", attachConnectionHandlers);
+}
+
 let chromeClient = null;
 const pendingRequests = new Map();   // MCP requests: reqId -> {resolve, timeout}
 const directRequests = new Map();    // Direct WS requests: reqId -> ws (from ask.mjs etc)
@@ -61,12 +91,7 @@ const keepaliveInterval = setInterval(() => {
   }
 }, 15_000);
 
-wss.on("error", (err) => {
-  logToFile(`WebSocket server error: ${err?.stack || err}`);
-  console.error("[Bridge] WebSocket server error:", err);
-});
-
-wss.on("connection", (ws) => {
+function attachConnectionHandlers(ws) {
   logToFile("New WebSocket client connected");
   // First connection is assumed to be the chrome extension
   if (!chromeClient) {
@@ -150,7 +175,9 @@ wss.on("connection", (ws) => {
       chromeClient = null;
     }
   });
-});
+}
+
+startWebSocketServer();
 
 const server = new Server(
   { name: "gemini-web-bridge", version: "1.0.0" },
